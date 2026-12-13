@@ -74,11 +74,7 @@ export const AddButton: FC<{ label: string; onClick: () => void }> = ({
   label,
   onClick
 }) => (
-  <button
-    type="button"
-    onClick={onClick}
-    className="btn btn-outline btn-sm mt-3"
-  >
+  <button type="button" onClick={onClick} className="btn btn-ghost btn-sm mt-3">
     + {label}
   </button>
 );

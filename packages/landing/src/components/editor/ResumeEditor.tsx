@@ -156,7 +156,7 @@ export const ResumeEditor: FC = () => {
           />
           <button
             type="button"
-            className="btn btn-outline btn-sm"
+            className="btn btn-ghost btn-sm"
             onClick={() =>
               download('resume.yaml', serializeResume(resume, 'yaml'))
             }
@@ -165,7 +165,7 @@ export const ResumeEditor: FC = () => {
           </button>
           <button
             type="button"
-            className="btn btn-outline btn-sm"
+            className="btn btn-ghost btn-sm"
             onClick={() =>
               download('resume.json', serializeResume(resume, 'json'))
             }
