@@ -14,11 +14,11 @@ import type { DownloadCell } from '@/components/templates/DownloadsTemplate';
 export const metadata: Metadata = {
   title: 'Downloads',
   description:
-    'Download the resume CLI for macOS, Windows, and Linux, or install it with the setup script.',
+    'Download the OpenCV CLI for macOS, Windows, and Linux, or install it with the setup script.',
   alternates: { canonical: '/downloads/' }
 };
 
-const GITHUB = 'https://github.com/hieudoanm/resume';
+const GITHUB = 'https://github.com/hieudoanm/open.cv';
 const RELEASES = `${GITHUB}/releases/latest/download`;
 const RELEASE_PAGE = `${GITHUB}/releases/latest`;
 const INSTALL_SH = `curl -fsSL ${GITHUB}/raw/master/scripts/install.sh`;
@@ -31,7 +31,7 @@ const CLI: DownloadCell[] = [
     assets: [
       {
         label: 'Apple Silicon',
-        href: `${RELEASES}/cli-resume-aarch64-apple-darwin`
+        href: `${RELEASES}/cli-open-cv-aarch64-apple-darwin`
       }
     ]
   },
@@ -40,7 +40,7 @@ const CLI: DownloadCell[] = [
     icon: PiAppleLogo,
     desc: 'Intel-based Macs.',
     assets: [
-      { label: 'Intel', href: `${RELEASES}/cli-resume-x86_64-apple-darwin` }
+      { label: 'Intel', href: `${RELEASES}/cli-open-cv-x86_64-apple-darwin` }
     ]
   },
   {
@@ -50,11 +50,11 @@ const CLI: DownloadCell[] = [
     assets: [
       {
         label: 'x86_64',
-        href: `${RELEASES}/cli-resume-x86_64-unknown-linux-gnu`
+        href: `${RELEASES}/cli-open-cv-x86_64-unknown-linux-gnu`
       },
       {
         label: 'ARM64',
-        href: `${RELEASES}/cli-resume-aarch64-unknown-linux-gnu`
+        href: `${RELEASES}/cli-open-cv-aarch64-unknown-linux-gnu`
       }
     ]
   },
@@ -65,11 +65,11 @@ const CLI: DownloadCell[] = [
     assets: [
       {
         label: '.exe',
-        href: `${RELEASES}/cli-resume-x86_64-pc-windows-msvc.exe`
+        href: `${RELEASES}/cli-open-cv-x86_64-pc-windows-msvc.exe`
       },
       {
         label: 'ARM64 (.exe)',
-        href: `${RELEASES}/cli-resume-aarch64-pc-windows-msvc.exe`
+        href: `${RELEASES}/cli-open-cv-aarch64-pc-windows-msvc.exe`
       }
     ]
   }
@@ -79,7 +79,7 @@ const MODELS: DownloadCell[] = [];
 
 const Downloads: FC = () => (
   <DownloadsTemplate
-    title="Download resume"
+    title="Download OpenCV"
     tagline="Write, render, validate, and serve your resume from Markdown or YAML — one Rust binary."
     releaseUrl={RELEASE_PAGE}
     sections={[

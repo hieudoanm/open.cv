@@ -5,7 +5,7 @@ import { ResumeEditor } from '@/components/editor/ResumeEditor';
 export const metadata: Metadata = {
   title: 'Resume editor',
   description:
-    'Edit your resume in the browser and export YAML or JSON compatible with the resume CLI.',
+    'Edit your resume in the browser and export YAML or JSON compatible with the OpenCV CLI.',
   alternates: { canonical: '/editor/' }
 };
 

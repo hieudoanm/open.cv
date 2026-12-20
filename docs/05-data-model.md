@@ -7,5 +7,5 @@
   `list_templates()`/`render_html(data, name)`; generated — do not edit.
 - **Outputs** — `resume.md` (Markdown), `resume.pdf` (via wkhtmltopdf),
   HTML (template render), JSON/YAML serialisations.
-- **Editor state** — `localStorage['resume-data']` as YAML.
+- **Editor state** — `localStorage['open-cv-data']` as YAML.
 - **API types** — `POST /api/v1/pdf` takes a JSON `ResumeData` body.

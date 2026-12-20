@@ -1,5 +1,5 @@
 {
-  "name": "@resume/landing",
+  "name": "@open-cv/landing",
   "version": "0.0.1",
   "private": true,
   "packageManager": "pnpm@12.30.1",
@@ -15,7 +15,7 @@
     "e2e:screenshots": "node e2e/screenshots.mjs"
   },
   "dependencies": {
-    "@resume/core": "workspace:*",
+    "@open-cv/core": "workspace:*",
     "@tailwindcss/typography": "0.5.20",
     "marked": "18.4.2",
     "next": "16.5.3",

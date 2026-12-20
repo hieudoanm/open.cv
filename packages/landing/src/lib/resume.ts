@@ -3,7 +3,7 @@ import init, {
   resume_parse,
   resume_serialize_json,
   resume_serialize_yaml
-} from '@resume/core';
+} from '@open-cv/core';
 import {
   RESUME_EDUCATION,
   RESUME_EXPERIENCE,
@@ -12,8 +12,8 @@ import {
   RESUME_SKILLS
 } from '@/lib/resume-data';
 
-// Types mirror crates/resume-core/src/types.rs (serde camelCase). Serde
-// itself lives in the @resume/core WASM build — call ensureWasm() once
+// Types mirror crates/open-cv-core/src/types.rs (serde camelCase). Serde
+// itself lives in the @open-cv/core WASM build — call ensureWasm() once
 // (client-side, post-mount) before using the parse/serialize helpers.
 
 export interface ResumeData {
@@ -109,7 +109,7 @@ export interface Reference {
 
 let wasmReady: Promise<unknown> | null = null;
 
-// Initializes the resume-core WASM module. Call once after mount (client
+// Initializes the open-cv-core WASM module. Call once after mount (client
 // only) — the resume_* exports throw until this resolves.
 export const ensureWasm = (): Promise<unknown> => {
   if (!wasmReady) wasmReady = init();
@@ -122,7 +122,7 @@ export const uid = (): string =>
     : Math.random().toString(36).slice(2);
 
 // resume_empty() returns the serde-default document — identical to
-// ResumeData::default()() in resume-core.
+// ResumeData::default()() in open-cv-core.
 export const emptyResume = (): ResumeData =>
   JSON.parse(resume_empty()) as ResumeData;
 
@@ -191,7 +191,8 @@ export const defaultResume = (): ResumeData => ({
   references: []
 });
 
-const STORAGE_KEY = 'resume-data';
+const STORAGE_KEY = 'open-cv-data';
+const LEGACY_STORAGE_KEY = 'resume-data';
 
 // resume_parse accepts YAML or JSON (YAML first, JSON fallback) and returns a
 // normalized JSON string with every schema field populated.
@@ -200,11 +201,16 @@ const parseDocument = (text: string): ResumeData =>
 
 export const loadResume = (): ResumeData => {
   if (typeof window === 'undefined') return defaultResume();
-  const raw = window.localStorage.getItem(STORAGE_KEY);
+  const raw =
+    window.localStorage.getItem(STORAGE_KEY) ??
+    window.localStorage.getItem(LEGACY_STORAGE_KEY);
   if (!raw) return defaultResume();
   try {
     const parsed = parseDocument(raw) as Partial<ResumeData>;
-    return { ...defaultResume(), ...parsed };
+    const resume = { ...defaultResume(), ...parsed };
+    saveResume(resume);
+    window.localStorage.removeItem(LEGACY_STORAGE_KEY);
+    return resume;
   } catch {
     return defaultResume();
   }

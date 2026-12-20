@@ -38,11 +38,11 @@ if [[ ${#VARIANTS[@]} -eq 0 || " ${VARIANTS[*]} " == *" all "* ]]; then
   VARIANTS=($(all_variants))
 fi
 
-# Prefer an installed `resume` binary; fall back to cargo run from the repo.
-if command -v resume >/dev/null 2>&1; then
-  run_resume() { resume "$@"; }
+# Prefer an installed `open-cv` binary; fall back to cargo run from the repo.
+if command -v open-cv >/dev/null 2>&1; then
+  run_resume() { open-cv "$@"; }
 else
-  run_resume() { cargo run -q -p resume-cli --manifest-path "$REPO_ROOT/Cargo.toml" -- "$@"; }
+  run_resume() { cargo run -q -p open-cv-cli --manifest-path "$REPO_ROOT/Cargo.toml" -- "$@"; }
 fi
 
 for variant in "${VARIANTS[@]}"; do

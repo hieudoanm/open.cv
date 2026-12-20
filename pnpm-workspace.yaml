@@ -1,5 +1,5 @@
 packages:
   - 'packages/**'
-  - 'crates/resume-core'
+  - 'crates/open-cv-core'
 
 minimumReleaseAge: 0

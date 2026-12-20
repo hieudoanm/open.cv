@@ -1,4 +1,4 @@
-# resume — Product Specification
+# OpenCV — Product Specification
 
 Product strategy · Functional requirements · Architecture · Data model ·
 Delivery roadmap
@@ -9,41 +9,40 @@ Delivery roadmap
 
 ## Normative documents
 
-| #   | Document                                                 | Governs                                                      |
-| --- | -------------------------------------------------------- | ------------------------------------------------------------ |
-| 00  | [`00-overview.md`](00-overview.md)                       | Product vision and scope                                     |
-| 01  | [`01-requirements.md`](01-requirements.md)               | Functional/non-functional requirements                       |
-| 02  | [`02-features.md`](02-features.md)                       | User-visible behaviour                                       |
-| 03  | [`03-user-stories.md`](03-user-stories.md)               | User goals and acceptance scenarios                          |
-| 04  | [`04-architecture.md`](04-architecture.md)               | Crate boundaries, WASM/CLI/HTTP/MCP surfaces                 |
-| 05  | [`05-data-model.md`](05-data-model.md)                   | `ResumeData` schema, templates, YAML/JSON/MD/PDF outputs     |
-| 06  | [`06-api-specification.md`](06-api-specification.md)     | CLI commands, HTTP API, MCP tools, WASM exports              |
-| 07  | [`07-ui-ux-design.md`](07-ui-ux-design.md)               | Editor UX, landing site, PDF themes                          |
-| 08  | [`08-tech-stack.md`](08-tech-stack.md)                   | Allowed technologies and dependency policy                   |
-| 09  | [`09-testing-strategy.md`](09-testing-strategy.md)       | Test layers, fixtures, acceptance criteria                   |
-| 10  | [`10-implementation-plan.md`](10-implementation-plan.md) | Phased delivery plan                                         |
-| 11  | [`11-deployment.md`](11-deployment.md)                   | CI, releases, GitHub Pages                                   |
-| 12  | [`12-operations.md`](12-operations.md)                   | Operations: monitoring, security, rollback                   |
+| #   | Document                                                 | Governs                                                  |
+| --- | -------------------------------------------------------- | -------------------------------------------------------- |
+| 00  | [`00-overview.md`](00-overview.md)                       | Product vision and scope                                 |
+| 01  | [`01-requirements.md`](01-requirements.md)               | Functional/non-functional requirements                   |
+| 02  | [`02-features.md`](02-features.md)                       | User-visible behaviour                                   |
+| 03  | [`03-user-stories.md`](03-user-stories.md)               | User goals and acceptance scenarios                      |
+| 04  | [`04-architecture.md`](04-architecture.md)               | Crate boundaries, WASM/CLI/HTTP/MCP surfaces             |
+| 05  | [`05-data-model.md`](05-data-model.md)                   | `ResumeData` schema, templates, YAML/JSON/MD/PDF outputs |
+| 06  | [`06-api-specification.md`](06-api-specification.md)     | CLI commands, HTTP API, MCP tools, WASM exports          |
+| 07  | [`07-ui-ux-design.md`](07-ui-ux-design.md)               | Editor UX, landing site, PDF themes                      |
+| 08  | [`08-tech-stack.md`](08-tech-stack.md)                   | Allowed technologies and dependency policy               |
+| 09  | [`09-testing-strategy.md`](09-testing-strategy.md)       | Test layers, fixtures, acceptance criteria               |
+| 10  | [`10-implementation-plan.md`](10-implementation-plan.md) | Phased delivery plan                                     |
+| 11  | [`11-deployment.md`](11-deployment.md)                   | CI, releases, GitHub Pages                               |
+| 12  | [`12-operations.md`](12-operations.md)                   | Operations: monitoring, security, rollback               |
 
 ---
 
 ## 1. Product vision
 
-Resume tooling: a Rust CLI/core that renders YAML resumes to
-Markdown/HTML/PDF, plus a static Next.js site — landing page, browser
-resume editor (`/editor`), and docs (`/docs`). The resume itself renders
-at `hieudoanm.github.io`. Rust port of the Go implementation.
+OpenCV is a Rust CLI/core that renders YAML resumes to Markdown/HTML/PDF,
+plus a static Next.js site — landing page, browser resume editor (`/editor`),
+and docs (`/docs`). It is a Rust port of the Go implementation.
 
 ## 2. Target users
 
-| Persona        | Primary need                        | Desired outcome                  |
-| -------------- | ----------------------------------- | -------------------------------- |
-| Job seeker     | Maintain a versioned resume         | Edit YAML → render PDF/MD        |
-| Developer      | Automate resume generation          | CLI, HTTP API, MCP, WASM         |
+| Persona    | Primary need                | Desired outcome           |
+| ---------- | --------------------------- | ------------------------- |
+| Job seeker | Maintain a versioned resume | Edit YAML → render PDF/MD |
+| Developer  | Automate resume generation  | CLI, HTTP API, MCP, WASM  |
 
 ## 3. Scope and priorities
 
-- **P0** — `resume` CLI (init/md/pdf/validate/serve/mcp), `resume-core`
+- **P0** — `open-cv` CLI (init/md/pdf/validate/serve/mcp), `open-cv-core`
   (WASM-compatible), template pipeline, landing + editor site.
 - **P1** — additional templates, richer validation.
 
@@ -55,8 +54,8 @@ See [`01-requirements.md`](01-requirements.md).
 
 ### Journey A — Author a resume
 
-1. `resume init` → edit `resume.yaml` → `resume validate` →
-   `resume pdf`/`resume md`.
+1. `open-cv init` → edit `resume.yaml` → `open-cv validate` →
+   `open-cv pdf`/`open-cv md`.
 
 ### Journey B — Edit in the browser
 
@@ -65,13 +64,13 @@ See [`01-requirements.md`](01-requirements.md).
 
 ## 6. Application surface
 
-| Surface            | Purpose                                   |
-| ------------------ | ----------------------------------------- |
-| `crates/resume-core` | Pure resume logic, wasm32-compatible     |
-| `crates/resume-cli`  | `resume` binary (clap)                  |
-| `packages/landing`   | Next.js site: `/`, `/editor`, `/downloads`, `/docs` |
-| `scripts/`           | install.sh, install-local.sh, convert_templates.py |
-| `@resume/core`       | pnpm package wrapping the WASM build      |
+| Surface               | Purpose                                             |
+| --------------------- | --------------------------------------------------- |
+| `crates/open-cv-core` | Pure resume logic, wasm32-compatible                |
+| `crates/open-cv-cli`  | `open-cv` binary (clap)                             |
+| `packages/landing`    | Next.js site: `/`, `/editor`, `/downloads`, `/docs` |
+| `scripts/`            | install.sh, install-local.sh, convert_templates.py  |
+| `@open-cv/core`       | pnpm package wrapping the WASM build                |
 
 ## 7. Technical architecture
 

@@ -1,10 +1,10 @@
-# resume-landing
+# open-cv-landing
 
-Static-export Next.js site for [resume](https://github.com/hieudoanm/resume):
+Static-export Next.js site for [OpenCV](https://github.com/hieudoanm/open.cv):
 
-- `/` — Hieu Doan's resume
+- `/` — OpenCV product landing page
 - `/editor` — browser resume editor; exports YAML/JSON compatible with
-  `resume-core`
+  `open-cv-core`
 
 ```bash
 pnpm install

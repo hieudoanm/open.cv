@@ -1,77 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://hieudoanm.github.io/resume/</loc>
+    <loc>https://hieudoanm.github.io/open.cv/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://hieudoanm.github.io/resume/editor/</loc>
+    <loc>https://hieudoanm.github.io/open.cv/editor/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://hieudoanm.github.io/resume/downloads/</loc>
+    <loc>https://hieudoanm.github.io/open.cv/downloads/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://hieudoanm.github.io/resume/docs/</loc>
+    <loc>https://hieudoanm.github.io/open.cv/docs/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://hieudoanm.github.io/resume/docs/getting-started/quickstart/</loc>
+    <loc>https://hieudoanm.github.io/open.cv/docs/getting-started/quickstart/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://hieudoanm.github.io/resume/docs/concepts/resume-format/</loc>
+    <loc>https://hieudoanm.github.io/open.cv/docs/concepts/resume-format/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://hieudoanm.github.io/resume/docs/api-reference/cli/</loc>
+    <loc>https://hieudoanm.github.io/open.cv/docs/api-reference/cli/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://hieudoanm.github.io/resume/docs/api-reference/http-api/</loc>
+    <loc>https://hieudoanm.github.io/open.cv/docs/api-reference/http-api/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://hieudoanm.github.io/resume/docs/guides/templates/</loc>
+    <loc>https://hieudoanm.github.io/open.cv/docs/guides/templates/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://hieudoanm.github.io/resume/docs/guides/mcp-server/</loc>
+    <loc>https://hieudoanm.github.io/open.cv/docs/guides/mcp-server/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://hieudoanm.github.io/resume/docs/guides/http-server/</loc>
+    <loc>https://hieudoanm.github.io/open.cv/docs/guides/http-server/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://hieudoanm.github.io/resume/docs/guides/how-to-install-cli-macos-silicon/</loc>
+    <loc>https://hieudoanm.github.io/open.cv/docs/guides/how-to-install-cli-macos-silicon/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://hieudoanm.github.io/resume/docs/guides/how-to-install-cli-macos-intel/</loc>
+    <loc>https://hieudoanm.github.io/open.cv/docs/guides/how-to-install-cli-macos-intel/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://hieudoanm.github.io/resume/docs/guides/how-to-install-cli-linux/</loc>
+    <loc>https://hieudoanm.github.io/open.cv/docs/guides/how-to-install-cli-linux/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://hieudoanm.github.io/resume/docs/guides/how-to-install-cli-windows/</loc>
+    <loc>https://hieudoanm.github.io/open.cv/docs/guides/how-to-install-cli-windows/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

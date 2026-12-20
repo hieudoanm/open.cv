@@ -1,6 +1,6 @@
 # HTTP API
 
-`resume serve` exposes a small JSON API for generating PDFs from resume
+`open-cv serve` exposes a small JSON API for generating PDFs from resume
 documents. An interactive Swagger UI is served alongside the spec.
 
 Base URL: `http://localhost:$PORT` (`PORT` env var, default `8080`).

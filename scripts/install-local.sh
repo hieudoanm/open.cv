@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# install-local.sh — Build (if needed) and install resume from this checkout.
+# install-local.sh — Build (if needed) and install OpenCV from this checkout.
 #
 # Unlike install.sh (which downloads a prebuilt release), this script always
 # installs the binary produced by the local working tree, making it suitable
@@ -14,7 +14,7 @@ set -euo pipefail
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_ROOT"
 
-BINARY="$REPO_ROOT/target/release/resume"
+BINARY="$REPO_ROOT/target/release/open-cv"
 INSTALL_DIR="${INSTALL_DIR:-$HOME/.local/bin}"
 
 # --- Detect platform ---------------------------------------------------------
@@ -38,7 +38,7 @@ esac
 needs_build=0
 if [[ ! -x "$BINARY" ]]; then
     needs_build=1
-    echo "No release build found at target/release/resume"
+    echo "No release build found at target/release/open-cv"
 elif [[ Cargo.toml -nt "$BINARY" || Cargo.lock -nt "$BINARY" ]] \
     || [[ -n "$(find crates -type f \( -name '*.rs' -o -name '*.html' \) -newer "$BINARY" -print -quit 2>/dev/null)" ]]; then
     needs_build=1
@@ -51,7 +51,7 @@ if [[ "$needs_build" -eq 1 ]]; then
         exit 1
     fi
     echo "Building release binary (this may take a while)..."
-    cargo build --release -p resume-cli
+    cargo build --release -p open-cv-cli
 fi
 
 if [[ ! -x "$BINARY" ]]; then
@@ -61,15 +61,15 @@ fi
 
 # --- Install (always overwrite: force fresh install) --------------------------
 mkdir -p "$INSTALL_DIR"
-install -m 0755 "$BINARY" "$INSTALL_DIR/resume"
-echo "Installed resume to $INSTALL_DIR/resume"
+install -m 0755 "$BINARY" "$INSTALL_DIR/open-cv"
+echo "Installed open-cv to $INSTALL_DIR/open-cv"
 
-# A different `resume` earlier on PATH would shadow this install. Warn
+# A different `open-cv` earlier on PATH would shadow this install. Warn
 # instead of silently installing a binary the user cannot reach.
-if command -v resume >/dev/null 2>&1; then
-    resolved="$(command -v resume)"
-    if [[ "$resolved" != "$INSTALL_DIR/resume" ]]; then
-        echo "warning: \`resume\` currently resolves to $resolved, not $INSTALL_DIR/resume" >&2
+if command -v open-cv >/dev/null 2>&1; then
+    resolved="$(command -v open-cv)"
+    if [[ "$resolved" != "$INSTALL_DIR/open-cv" ]]; then
+        echo "warning: \`open-cv\` currently resolves to $resolved, not $INSTALL_DIR/open-cv" >&2
         echo "         reinstall with a directory earlier on PATH, e.g.:" >&2
         echo "           INSTALL_DIR=\$HOME/bin ./scripts/install-local.sh" >&2
     fi
@@ -77,9 +77,9 @@ else
     case ":$PATH:" in
         *":$INSTALL_DIR:"*) ;;
         *)
-            echo "warning: $INSTALL_DIR is not on PATH; add it or invoke $INSTALL_DIR/resume directly" >&2
+            echo "warning: $INSTALL_DIR is not on PATH; add it or invoke $INSTALL_DIR/open-cv directly" >&2
             ;;
     esac
 fi
 
-"$INSTALL_DIR/resume" --help >/dev/null
+"$INSTALL_DIR/open-cv" --help >/dev/null

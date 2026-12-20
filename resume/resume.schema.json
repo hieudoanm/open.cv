@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/hieudoanm/resume/resume/resume.schema.json",
+  "$id": "https://github.com/hieudoanm/open.cv/resume/resume.schema.json",
   "title": "Resume",
-  "description": "Resume data consumed by the `resume` CLI (`init`, `md`, `pdf`, `validate`, `serve`, `mcp`). Field names are camelCase; every field is optional at parse time — `resume validate` enforces the required fields listed below.",
+  "description": "Resume data consumed by the `open-cv` CLI (`init`, `md`, `pdf`, `validate`, `serve`, `mcp`). Field names are camelCase; every field is optional at parse time — `open-cv validate` enforces the required fields listed below.",
   "type": "object",
   "additionalProperties": false,
   "properties": {
@@ -72,11 +72,11 @@
       "properties": {
         "fullName": {
           "type": "string",
-          "description": "Required by `resume validate`."
+          "description": "Required by `open-cv validate`."
         },
         "jobTitle": {
           "type": "string",
-          "description": "Required by `resume validate`."
+          "description": "Required by `open-cv validate`."
         }
       }
     },
@@ -86,7 +86,7 @@
       "properties": {
         "email": {
           "type": "string",
-          "description": "Required by `resume validate`."
+          "description": "Required by `open-cv validate`."
         },
         "phone": { "type": "string" },
         "address": { "type": "string" }
@@ -112,16 +112,16 @@
         },
         "company": {
           "type": "string",
-          "description": "Required by `resume validate`."
+          "description": "Required by `open-cv validate`."
         },
         "role": {
           "type": "string",
-          "description": "Required by `resume validate`."
+          "description": "Required by `open-cv validate`."
         },
         "location": { "type": "string" },
         "startDate": {
           "type": "string",
-          "description": "Required by `resume validate`. Convention: YYYY-MM (e.g. \"2025-10\"); \"Present\" for endDate when ongoing."
+          "description": "Required by `open-cv validate`. Convention: YYYY-MM (e.g. \"2025-10\"); \"Present\" for endDate when ongoing."
         },
         "endDate": { "type": "string" },
         "description": {
@@ -138,11 +138,11 @@
         "id": { "type": "string" },
         "school": {
           "type": "string",
-          "description": "Required by `resume validate`."
+          "description": "Required by `open-cv validate`."
         },
         "degree": {
           "type": "string",
-          "description": "Required by `resume validate`."
+          "description": "Required by `open-cv validate`."
         },
         "field": {
           "type": "string",
@@ -185,11 +185,11 @@
         "id": { "type": "string" },
         "category": {
           "type": "string",
-          "description": "Required by `resume validate`. E.g. \"Programming Languages\"."
+          "description": "Required by `open-cv validate`. E.g. \"Programming Languages\"."
         },
         "items": {
           "type": "string",
-          "description": "Required by `resume validate`. Comma-separated skills."
+          "description": "Required by `open-cv validate`. Comma-separated skills."
         }
       }
     },
@@ -226,19 +226,19 @@
         "id": { "type": "string" },
         "name": {
           "type": "string",
-          "description": "Required by `resume validate`."
+          "description": "Required by `open-cv validate`."
         },
         "title": {
           "type": "string",
-          "description": "Required by `resume validate`."
+          "description": "Required by `open-cv validate`."
         },
         "organization": {
           "type": "string",
-          "description": "Required by `resume validate`."
+          "description": "Required by `open-cv validate`."
         },
         "email": {
           "type": "string",
-          "description": "Required by `resume validate`."
+          "description": "Required by `open-cv validate`."
         }
       }
     }

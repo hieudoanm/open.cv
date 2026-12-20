@@ -1,11 +1,11 @@
 # MCP server
 
-`resume mcp serve` runs a Model Context Protocol server over stdio
+`open-cv mcp serve` runs a Model Context Protocol server over stdio
 (JSON-RPC 2.0), letting MCP clients — Claude, Cursor, custom agents — drive
-the resume toolchain.
+the OpenCV toolchain.
 
 ```sh
-resume mcp serve
+open-cv mcp serve
 ```
 
 ## Protocol
@@ -24,7 +24,7 @@ resume mcp serve
 | `resume_templates` | List available templates                        | none                            |
 
 `tools/call` currently returns stub responses — the tool surface is defined
-but execution is delegated to the CLI. Check `resume --help` and the
+but execution is delegated to the CLI. Check `open-cv --help` and the
 [CLI reference](../api-reference/cli.md) for the underlying commands.
 
 ## Client configuration
@@ -34,8 +34,8 @@ Point your MCP client at the binary, e.g.:
 ```json
 {
   "mcpServers": {
-    "resume": {
-      "command": "resume",
+    "open-cv": {
+      "command": "open-cv",
       "args": ["mcp", "serve"]
     }
   }

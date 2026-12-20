@@ -1,6 +1,6 @@
 # Resume format
 
-`resume` reads YAML or JSON. Both commands accept either — `resume md -i
+`open-cv` reads YAML or JSON. Both commands accept either — `open-cv md -i
 resume.json` works the same as `resume.yaml`. The schema is serde
 `camelCase`, so keys are `fullName`, `jobTitle`, `startDate`, and so on.
 
@@ -92,5 +92,5 @@ list (e.g. `Go, Python, Kubernetes`).
 
 ## Validation
 
-`resume validate [file]` parses the document and runs the schema checks in
-`resume-core` — it fails fast on the first error and prints it to stderr.
+`open-cv validate [file]` parses the document and runs the schema checks in
+`open-cv-core` — it fails fast on the first error and prints it to stderr.

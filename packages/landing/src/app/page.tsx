@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/' }
 };
 
-const GITHUB = 'https://github.com/hieudoanm/resume';
+const GITHUB = 'https://github.com/hieudoanm/open.cv';
 
 type TokKind =
   'prompt' | 'cmd' | 'flag' | 'str' | 'key' | 'url' | 'dim' | 'ok' | 'err';
@@ -77,7 +77,7 @@ const FEATURES: Feature[] = [
   },
   {
     title: 'Markdown, HTML and PDF',
-    body: 'resume md writes a clean Markdown document, pdf shells out to wkhtmltopdf, and serve exposes the same rendering over HTTP.',
+    body: 'open-cv md writes a clean Markdown document, pdf shells out to wkhtmltopdf, and serve exposes the same rendering over HTTP.',
     icon: PiFilePdf
   },
   {
@@ -87,12 +87,12 @@ const FEATURES: Feature[] = [
   },
   {
     title: 'HTTP API included',
-    body: 'resume serve runs an axum server with POST /api/v1/pdf, health checks and an OpenAPI spec with Swagger UI out of the box.',
+    body: 'open-cv serve runs an axum server with POST /api/v1/pdf, health checks and an OpenAPI spec with Swagger UI out of the box.',
     icon: PiGlobe
   },
   {
     title: 'Browser editor',
-    body: 'The /editor app edits the same YAML/JSON schema in the browser via the resume-core WASM build — export and feed it straight to the CLI.',
+    body: 'The /editor app edits the same YAML/JSON schema in the browser via the open-cv-core WASM build — export and feed it straight to the CLI.',
     icon: PiBrowser
   }
 ];
@@ -152,7 +152,7 @@ const Home: NextPage = () => (
       {/* hero */}
       <Hero
         title="Your resume, as code."
-        description="resume is a Rust CLI that renders a YAML or JSON resume into Markdown, HTML or PDF — 64 templates, an MCP server for AI agents, an HTTP API, and a browser editor that produces the same schema. One binary, fully offline, no accounts."
+        description="OpenCV is a Rust CLI that renders a YAML or JSON resume into Markdown, HTML or PDF — 64 templates, an MCP server for AI agents, an HTTP API, and a browser editor that produces the same schema. One binary, fully offline, no accounts."
         primary={{ label: 'Try the editor', href: '/editor/' }}
         secondary={{ label: 'Source on GitHub', href: GITHUB, external: true }}
         stats={[
@@ -166,25 +166,25 @@ const Home: NextPage = () => (
             [
               { t: '$ ', c: 'prompt' },
               {
-                t: 'curl -fsSL https://raw.githubusercontent.com/hieudoanm/resume/master/scripts/install.sh | bash',
+                t: 'curl -fsSL https://raw.githubusercontent.com/hieudoanm/open.cv/master/scripts/install.sh | bash',
                 c: 'url'
               }
             ],
             [
               { t: '$ ', c: 'prompt' },
-              { t: 'resume', c: 'cmd' },
+              { t: 'open-cv', c: 'cmd' },
               { t: ' init', c: 'dim' }
             ],
             [{ t: 'Created resume.yaml', c: 'ok' }],
             [
               { t: '$ ', c: 'prompt' },
-              { t: 'resume', c: 'cmd' },
+              { t: 'open-cv', c: 'cmd' },
               { t: ' md', c: 'dim' }
             ],
             [{ t: 'Generated resume.md', c: 'ok' }],
             [
               { t: '$ ', c: 'prompt' },
-              { t: 'resume', c: 'cmd' },
+              { t: 'open-cv', c: 'cmd' },
               { t: ' pdf', c: 'dim' },
               { t: ' --template', c: 'flag' },
               { t: ' sidebar/classic', c: 'str' }
@@ -192,7 +192,7 @@ const Home: NextPage = () => (
             [{ t: 'Generated resume.pdf', c: 'ok' }],
             [
               { t: '$ ', c: 'prompt' },
-              { t: 'resume', c: 'cmd' },
+              { t: 'open-cv', c: 'cmd' },
               { t: ' validate', c: 'dim' }
             ],
             [{ t: 'resume.yaml is valid', c: 'ok' }]
@@ -202,7 +202,7 @@ const Home: NextPage = () => (
 
       <Features
         title="Edit once. Ship everywhere."
-        description="resume-core is a pure Rust crate — the same code path powers the CLI, the HTTP server, the MCP tools and the browser editor's WASM build."
+        description="open-cv-core is a pure Rust crate — the same code path powers the CLI, the HTTP server, the MCP tools and the browser editor's WASM build."
         features={FEATURES}
       />
 
@@ -273,14 +273,14 @@ const Home: NextPage = () => (
                 [
                   { t: '$ ', c: 'prompt' },
                   {
-                    t: 'git clone https://github.com/hieudoanm/resume',
+                    t: 'git clone https://github.com/hieudoanm/open.cv',
                     c: 'url'
                   }
                 ],
                 [
                   { t: '$ ', c: 'prompt' },
                   { t: 'cd', c: 'cmd' },
-                  { t: ' resume', c: 'dim' }
+                  { t: ' open.cv', c: 'dim' }
                 ],
                 [
                   { t: '$ ', c: 'prompt' },
@@ -288,27 +288,27 @@ const Home: NextPage = () => (
                   { t: ' build ', c: 'dim' },
                   { t: '--release', c: 'flag' },
                   { t: ' -p ', c: 'dim' },
-                  { t: 'resume-cli', c: 'flag' }
+                  { t: 'open-cv-cli', c: 'flag' }
                 ],
                 [
                   { t: '$ ', c: 'prompt' },
-                  { t: './target/release/resume', c: 'cmd' },
+                  { t: './target/release/open-cv', c: 'cmd' },
                   { t: ' --version', c: 'dim' }
                 ],
-                [{ t: 'resume 0.0.1', c: 'ok' }]
+                [{ t: 'open-cv 0.0.1', c: 'ok' }]
               ]}
             />
             <Terminal
               lines={[
                 [
                   { t: '$ ', c: 'prompt' },
-                  { t: 'resume', c: 'cmd' },
+                  { t: 'open-cv', c: 'cmd' },
                   { t: ' init', c: 'dim' }
                 ],
                 [{ t: 'Created resume.yaml', c: 'ok' }],
                 [
                   { t: '$ ', c: 'prompt' },
-                  { t: 'resume', c: 'cmd' },
+                  { t: 'open-cv', c: 'cmd' },
                   { t: ' md', c: 'dim' },
                   { t: ' -t', c: 'flag' },
                   { t: ' minimal/minimal', c: 'str' }
@@ -316,7 +316,7 @@ const Home: NextPage = () => (
                 [{ t: 'Generated resume.md', c: 'ok' }],
                 [
                   { t: '$ ', c: 'prompt' },
-                  { t: 'resume', c: 'cmd' },
+                  { t: 'open-cv', c: 'cmd' },
                   { t: ' pdf', c: 'dim' },
                   { t: ' -o', c: 'flag' },
                   { t: ' cv.pdf', c: 'str' }
@@ -324,7 +324,7 @@ const Home: NextPage = () => (
                 [{ t: 'Generated cv.pdf', c: 'ok' }],
                 [
                   { t: '$ ', c: 'prompt' },
-                  { t: 'resume', c: 'cmd' },
+                  { t: 'open-cv', c: 'cmd' },
                   { t: ' serve', c: 'dim' }
                 ],
                 [{ t: 'listening on http://localhost:8080', c: 'dim' }]

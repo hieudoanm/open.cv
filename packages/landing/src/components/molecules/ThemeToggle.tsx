@@ -3,9 +3,9 @@
 import type { FC } from 'react';
 import { PiMoon, PiSun } from 'react-icons/pi';
 
-export const THEME_STORAGE_KEY = 'resume-theme';
-export const LIGHT_THEME = 'resume-light';
-export const DARK_THEME = 'resume-dark';
+export const THEME_STORAGE_KEY = 'open-cv-theme';
+export const LIGHT_THEME = 'open-cv-light';
+export const DARK_THEME = 'open-cv-dark';
 
 const toggleTheme = () => {
   const root = document.documentElement;
@@ -24,7 +24,8 @@ const ThemeToggle: FC<{ className?: string }> = ({ className }) => (
     onClick={toggleTheme}
     aria-label="Toggle dark mode"
     title="Toggle dark mode"
-    className={className ?? 'btn btn-ghost btn-sm btn-square'}>
+    className={className ?? 'btn btn-ghost btn-sm btn-square'}
+  >
     <PiMoon className="theme-icon-moon h-4 w-4" />
     <PiSun className="theme-icon-sun h-4 w-4" />
   </button>

@@ -1,11 +1,12 @@
 [workspace]
 resolver = "2"
-members = ["crates/resume-core", "crates/resume-cli"]
+members = ["crates/open-cv-core", "crates/open-cv-cli"]
 
 [workspace.package]
 version = "0.0.1"
 edition = "2021"
 license = "MIT"
+repository = "https://github.com/hieudoanm/open.cv"
 
 [workspace.dependencies]
 serde = { version = "=1.0.230", features = ["derive"] }

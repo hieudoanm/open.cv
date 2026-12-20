@@ -5,14 +5,14 @@ import Footer from '@/components/molecules/Footer';
 import Navbar from '@/components/molecules/Navbar';
 import './globals.css';
 
-const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('resume-theme');if(!t){t='resume-light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`;
+const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('open-cv-theme');if(!t){t='open-cv-light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`;
 
 const inter = Inter({ subsets: ['latin'] });
 
-const GITHUB = 'https://github.com/hieudoanm/resume';
-const BASE = process.env.NODE_ENV === 'production' ? '/resume' : '';
+const GITHUB = 'https://github.com/hieudoanm/open.cv';
+const BASE = process.env.NODE_ENV === 'production' ? '/open.cv' : '';
 const LOGO =
-  process.env.NODE_ENV === 'production' ? '/resume/logo.svg' : '/logo.svg';
+  process.env.NODE_ENV === 'production' ? '/open.cv/logo.svg' : '/logo.svg';
 
 const NAV_LINKS = [
   { label: 'Editor', href: '/editor/' },
@@ -21,24 +21,24 @@ const NAV_LINKS = [
 ];
 
 const DESCRIPTION =
-  'Hieu Doan — software engineer with 10+ years of experience. Resume and a browser-based Resume editor that exports YAML for the resume CLI.';
+  'OpenCV — a Rust CLI and browser editor that render YAML/JSON resumes to Markdown, HTML and PDF.';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://hieudoanm.github.io/resume/'),
+  metadataBase: new URL('https://hieudoanm.github.io/open.cv/'),
   title: {
-    default: 'Hieu Doan — Resume',
-    template: '%s — Hieu Doan'
+    default: 'OpenCV — Resume toolkit',
+    template: '%s — OpenCV'
   },
   description: DESCRIPTION,
-  keywords: ['resume', 'Hieu Doan', 'software engineer', 'YAML', 'Rust'],
-  authors: [{ name: 'hieudoan', url: 'https://github.com/hieudoanm' }],
-  category: 'personal',
+  keywords: ['resume', 'CV', 'YAML', 'Rust', 'PDF', 'CLI'],
+  authors: [{ name: 'Hieu Doan', url: 'https://hieudoanm.github.io' }],
+  category: 'developer tools',
   openGraph: {
-    siteName: 'Hieu Doan — Resume',
+    siteName: 'OpenCV',
     type: 'website',
-    title: 'Hieu Doan — Resume',
+    title: 'OpenCV — Resume toolkit',
     description: DESCRIPTION,
-    url: 'https://hieudoanm.github.io/resume/',
+    url: 'https://hieudoanm.github.io/open.cv/',
     images: ['/og.png']
   },
   twitter: { card: 'summary_large_image', images: ['/og.png'] },
@@ -57,22 +57,22 @@ interface RootLayoutProps {
 const RootLayout: FC<RootLayoutProps> = ({ children }) => (
   <html
     lang="en"
-    data-theme="resume-light"
+    data-theme="open-cv-light"
     suppressHydrationWarning
     className={`scroll-smooth antialiased motion-reduce:scroll-auto ${inter.className}`}
   >
     <body className="bg-base-100 text-base-content m-0 leading-relaxed">
       <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       <Navbar
-        name="resume"
+        name="OpenCV"
         logoSrc={LOGO}
         links={NAV_LINKS}
         githubUrl={GITHUB}
       />
       {children}
       <Footer
-        name="hieudoan"
-        tagline="Resume & Resume editor · MIT licensed"
+        name="OpenCV"
+        tagline="Resume toolkit · MIT licensed"
         githubUrl={GITHUB}
       />
     </body>

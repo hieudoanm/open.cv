@@ -2,7 +2,7 @@
  * E2E screenshot capture — renders the static export (out/) in headless
  * Chromium and saves one 16:9 PNG per page into ../screenshots/.
  *
- * The production build lives under the `/resume` basePath, so this script
+ * The production build lives under the `/open.cv` basePath, so this script
  * serves `out/` with that prefix stripped — same URLs GitHub Pages uses.
  *
  * Usage: pnpm e2e:screenshots   (run `pnpm build` first if out/ is stale)
@@ -40,8 +40,8 @@ if (!chromium) {
 const ROOT = fileURLToPath(new URL('..', import.meta.url)); // packages/landing/
 const OUT_DIR = join(ROOT, 'out');
 const SHOTS_DIR = join(ROOT, 'screenshots');
-const LIGHT_THEME = 'resume-light';
-const BASE_PATH = '/resume';
+const LIGHT_THEME = 'open-cv-light';
+const BASE_PATH = '/open.cv';
 
 const PAGES = [
   { path: '/', name: 'home' },

@@ -3,12 +3,12 @@
 
 @plugin 'daisyui' {
   themes:
-    resume-light --default,
-    resume-dark;
+    open-cv-light --default,
+    open-cv-dark;
 }
 
 @plugin 'daisyui/theme' {
-  name: 'resume-light';
+  name: 'open-cv-light';
   default: true;
   prefersdark: false;
   color-scheme: 'light';
@@ -64,7 +64,7 @@
 }
 
 @plugin 'daisyui/theme' {
-  name: 'resume-dark';
+  name: 'open-cv-dark';
   default: false;
   prefersdark: true;
   color-scheme: 'dark';
@@ -99,12 +99,12 @@
 }
 
 /* theme toggle icons: moon shows in light mode, sun in dark mode */
-[data-theme='resume-dark'] .theme-icon-moon,
-[data-theme='resume-light'] .theme-icon-sun {
+[data-theme='open-cv-dark'] .theme-icon-moon,
+[data-theme='open-cv-light'] .theme-icon-sun {
   display: none;
 }
 
-[data-theme='resume-dark'] .prose {
+[data-theme='open-cv-dark'] .prose {
   --tw-prose-lead: #9ca3af;
   --tw-prose-counters: #9ca3af;
   --tw-prose-quotes: #9ca3af;

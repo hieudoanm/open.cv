@@ -20,5 +20,5 @@ next-env.d.ts
 .env*.local
 
 # wasm-bindgen output (regenerate with scripts/build-wasm.sh)
-crates/resume-core/pkg
+crates/open-cv-core/pkg
 .tracers/cache/

@@ -5,45 +5,45 @@
   <circle cx="56" cy="40" r="8" fill="#ff5f57"/>
   <circle cx="84" cy="40" r="8" fill="#febc2e"/>
   <circle cx="112" cy="40" r="8" fill="#28c840"/>
-  <text x="640" y="47" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="17" fill="#8a8a8a">resume — zsh</text>
+  <text x="640" y="47" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="17" fill="#8a8a8a">open-cv — zsh</text>
   <g opacity="1">
-    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="104"><tspan fill="#5eead4">$</tspan> <tspan fill="#e5e5e5">resume init</tspan></text></g>
+    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="104"><tspan fill="#5eead4">$</tspan> <tspan fill="#e5e5e5">open-cv init</tspan></text></g>
   </g>
   <g opacity="1">
     <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="130"><tspan fill="#9ca3af">Created resume.yaml</tspan></text></g>
   </g>
   <g opacity="1">
-    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="156"><tspan fill="#5eead4">$</tspan> <tspan fill="#e5e5e5">resume validate</tspan></text></g>
+    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="156"><tspan fill="#5eead4">$</tspan> <tspan fill="#e5e5e5">open-cv validate</tspan></text></g>
   </g>
   <g opacity="1">
-    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="182"><tspan fill="#f87171">resume: validation failed: contact.email is required</tspan></text></g>
+    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="182"><tspan fill="#f87171">open-cv: validation failed: contact.email is required</tspan></text></g>
   </g>
   <g opacity="1">
     <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="208"><tspan fill="#6b7280"># edit resume.yaml …</tspan></text></g>
   </g>
   <g opacity="1">
-    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="234"><tspan fill="#5eead4">$</tspan> <tspan fill="#e5e5e5">resume validate</tspan></text></g>
+    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="234"><tspan fill="#5eead4">$</tspan> <tspan fill="#e5e5e5">open-cv validate</tspan></text></g>
   </g>
   <g opacity="1">
     <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="260"><tspan fill="#7dd3a8">Validation passed: resume.yaml</tspan></text></g>
   </g>
   <g opacity="1">
-    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="286"><tspan fill="#5eead4">$</tspan> <tspan fill="#e5e5e5">resume md</tspan></text></g>
+    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="286"><tspan fill="#5eead4">$</tspan> <tspan fill="#e5e5e5">open-cv md</tspan></text></g>
   </g>
   <g opacity="1">
     <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="312"><tspan fill="#9ca3af">Generated resume.md</tspan></text></g>
   </g>
   <g opacity="1">
-    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="338"><tspan fill="#5eead4">$</tspan> <tspan fill="#e5e5e5">resume pdf -t classic/classic</tspan></text></g>
+    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="338"><tspan fill="#5eead4">$</tspan> <tspan fill="#e5e5e5">open-cv pdf -t classic/classic</tspan></text></g>
   </g>
   <g opacity="1">
     <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="364"><tspan fill="#9ca3af">Generated resume.pdf using template classic/classic</tspan></text></g>
   </g>
   <g opacity="1">
-    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="390"><tspan fill="#5eead4">$</tspan> <tspan fill="#e5e5e5">resume serve</tspan></text></g>
+    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="390"><tspan fill="#5eead4">$</tspan> <tspan fill="#e5e5e5">open-cv serve</tspan></text></g>
   </g>
   <g opacity="1">
-    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="416"><tspan fill="#9ca3af">╭─ Resume Server ─────────────────────────────╮</tspan></text></g>
+    <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="416"><tspan fill="#9ca3af">╭─ OpenCV Server ─────────────────────────────╮</tspan></text></g>
   </g>
   <g opacity="1">
     <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="18"><text x="44" y="442"><tspan fill="#9ca3af">│                                              │</tspan></text></g>

@@ -1,10 +1,10 @@
 # Templates
 
-`resume pdf` renders through HTML templates embedded in the binary — 64
+`open-cv pdf` renders through HTML templates embedded in the binary — 64
 templates in 8 families, named `family/variant`. Pass one with `-t`:
 
 ```sh
-resume pdf -t classic/elegant
+open-cv pdf -t classic/elegant
 ```
 
 The default is `classic/classic`. Unknown names fall back to
@@ -30,7 +30,7 @@ values. The same template names work for the `template` query parameter on
 
 ## Listing programmatically
 
-There is no `resume templates` CLI subcommand — the list is exposed through
+There is no `open-cv templates` CLI subcommand — the list is exposed through
 the [MCP server](mcp-server.md) (`resume_templates` tool) and the WASM
 `resume_list_templates` export used by the web app.
 
@@ -38,5 +38,5 @@ the [MCP server](mcp-server.md) (`resume_templates` tool) and the WASM
 
 Templates are generated from the Go sources in the original project and
 embedded at compile time — they cannot be overridden at runtime. To use a
-custom design, render Markdown with `resume md` and style it yourself, or
+custom design, render Markdown with `open-cv md` and style it yourself, or
 contribute a template upstream.

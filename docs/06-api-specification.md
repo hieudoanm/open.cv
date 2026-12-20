@@ -1,16 +1,16 @@
 # 06 — API Specification
 
-## CLI (`resume`)
+## CLI (`open-cv`)
 
-- `resume init` — scaffold `resume.yaml`.
-- `resume md [-i in.yaml] [-o out.md]`
-- `resume pdf [-i in.yaml] [-o out.pdf] [-t template]`
-- `resume validate [file]`
-- `resume serve [PORT]` (default 8080):
+- `open-cv init` — scaffold `resume.yaml`.
+- `open-cv md [-i in.yaml] [-o out.md]`
+- `open-cv pdf [-i in.yaml] [-o out.pdf] [-t template]`
+- `open-cv validate [file]`
+- `open-cv serve [PORT]` (default 8080):
   - `POST /api/v1/pdf` — JSON `ResumeData` → PDF bytes (`?template=`)
   - `GET /api/v1/health`
   - `GET /api/v1/openapi.json`, `GET /api/v1/docs` (Swagger UI)
-- `resume mcp serve` — stdio JSON-RPC 2.0 (`initialize`, `tools/list`,
+- `open-cv mcp serve` — stdio JSON-RPC 2.0 (`initialize`, `tools/list`,
   `tools/call`).
 
 ## WASM exports (`resume_*`)
@@ -23,4 +23,4 @@
 
 ## Site routes
 
-`/` landing, `/editor`, `/downloads`, `/docs` → `/resume` basePath.
+`/` landing, `/editor`, `/downloads`, `/docs` → `/open.cv` basePath.

@@ -14,28 +14,28 @@ Pick the guide for your platform:
 Or install straight from a checkout:
 
 ```sh
-./scripts/install-local.sh   # release build -> ~/.local/bin/resume
+./scripts/install-local.sh   # release build -> ~/.local/bin/open-cv
 ```
 
 ## 2. Scaffold a resume
 
 ```sh
-resume init
+open-cv init
 ```
 
 This writes a starter `resume.yaml` in the current directory (it refuses to
 overwrite an existing file). Edit it with your real details — the schema is
 documented in [Resume format](../concepts/resume-format.md).
 
-Prefer a GUI? The [browser editor](https://hieudoanm.github.io/resume/editor/)
+Prefer a GUI? The [browser editor](https://hieudoanm.github.io/open.cv/editor/)
 produces the same YAML/JSON — download it and feed it to the CLI.
 
 ## 3. Render
 
 ```sh
-resume validate                 # check the file parses and validates
-resume md                       # resume.yaml -> resume.md
-resume pdf -t classic/elegant   # resume.yaml -> resume.pdf (needs wkhtmltopdf)
+open-cv validate                 # check the file parses and validates
+open-cv md                       # resume.yaml -> resume.md
+open-cv pdf -t classic/elegant   # resume.yaml -> resume.pdf (needs wkhtmltopdf)
 ```
 
 `md` and `pdf` default to `resume.yaml` / `resume.md` / `resume.pdf` — override

@@ -458,6 +458,31 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
 
 [[package]]
+name = "open-cv-cli"
+version = "0.0.1"
+dependencies = [
+ "anyhow",
+ "axum",
+ "clap",
+ "open-cv-core",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "tokio",
+]
+
+[[package]]
+name = "open-cv-core"
+version = "0.0.1"
+dependencies = [
+ "minijinja",
+ "serde",
+ "serde_json",
+ "serde_yml",
+ "wasm-bindgen",
+]
+
+[[package]]
 name = "parking_lot"
 version = "0.12.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -523,31 +548,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ed2bf2547551a7053d6fdfafda3f938979645c44812fbfcda098faae3f1a362d"
 dependencies = [
  "bitflags",
-]
-
-[[package]]
-name = "resume-cli"
-version = "0.0.1"
-dependencies = [
- "anyhow",
- "axum",
- "clap",
- "resume-core",
- "serde",
- "serde_json",
- "tempfile",
- "tokio",
-]
-
-[[package]]
-name = "resume-core"
-version = "0.0.1"
-dependencies = [
- "minijinja",
- "serde",
- "serde_json",
- "serde_yml",
- "wasm-bindgen",
 ]
 
 [[package]]

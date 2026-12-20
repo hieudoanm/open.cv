@@ -1,6 +1,6 @@
 # assets
 
-Branding, demo media, and generated images for the `resume` repo.
+Branding, demo media, and generated images for the `open-cv` repo.
 Everything here is source material — the PNGs/GIFs are generated, never
 hand-edited.
 
