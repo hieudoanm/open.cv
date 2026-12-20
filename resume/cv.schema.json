@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/hieudoanm/open.cv/resume/resume.schema.json",
-  "title": "Resume",
-  "description": "Resume data consumed by the `open-cv` CLI (`init`, `md`, `pdf`, `validate`, `serve`, `mcp`). Field names are camelCase; every field is optional at parse time — `open-cv validate` enforces the required fields listed below.",
+  "$id": "https://github.com/hieudoanm/open.cv/resume/cv.schema.json",
+  "title": "CV",
+  "description": "CV data consumed by the `open-cv` CLI (`init`, `md`, `pdf`, `validate`, `serve`, `mcp`). Field names are camelCase; every field is optional at parse time — `open-cv validate` enforces the required fields listed below.",
   "type": "object",
   "additionalProperties": false,
   "properties": {
