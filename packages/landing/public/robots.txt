@@ -26,3 +26,8 @@ Allow: /
 
 User-agent: Applebot-Extended
 Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://hieudoanm.github.io/open.cv/sitemap.xml
