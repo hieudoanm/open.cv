@@ -5,7 +5,7 @@ import CTA from '../CTA';
 const base = {
   title: 'Ready to render?',
   description: 'Point resume at your YAML.',
-  primary: { label: 'Get started', href: '/docs/' }
+  primary: { label: 'Get started', href: '/docs/' },
 };
 
 describe('CTA', () => {
@@ -24,7 +24,7 @@ describe('CTA', () => {
         primary={{
           label: 'GitHub',
           href: 'https://github.com/x',
-          external: true
+          external: true,
         }}
       />
     );

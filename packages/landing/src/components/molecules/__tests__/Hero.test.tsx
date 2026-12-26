@@ -8,8 +8,8 @@ const base = {
   primary: { label: 'Convert', href: '/app/' },
   stats: [
     { value: '64', label: 'templates' },
-    { value: '1', label: 'binary' }
-  ]
+    { value: '1', label: 'binary' },
+  ],
 };
 
 describe('Hero', () => {
@@ -29,9 +29,8 @@ describe('Hero', () => {
         secondary={{
           label: 'Docs',
           href: 'https://github.com/x',
-          external: true
-        }}
-      >
+          external: true,
+        }}>
         <div>terminal</div>
       </Hero>
     );
