@@ -1,3 +1,5 @@
+mod figlet;
+
 mod cmd_init;
 mod cmd_mcp;
 mod cmd_md;
@@ -40,6 +42,7 @@ enum Commands {
 }
 
 fn main() {
+    eprintln!("{}", figlet::self_banner());
     let cli = Cli::parse();
     if let Err(err) = run(cli) {
         eprintln!("open-cv: {err:#}");
