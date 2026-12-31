@@ -17,17 +17,38 @@ const LOGO =
 const NAV_LINKS = [
   { label: 'Editor', href: '/editor/' },
   { label: 'Downloads', href: '/downloads/' },
-  { label: 'Docs', href: '/docs/' }
+  { label: 'Docs', href: '/docs/' },
 ];
 
 const DESCRIPTION =
   'OpenCV — a Rust CLI and browser editor that render YAML/JSON resumes to Markdown, HTML and PDF.';
 
+const JSON_LD = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      name: 'OpenCV',
+      url: 'https://hieudoanm.github.io/open.cv/',
+      description: DESCRIPTION,
+    },
+    {
+      '@type': 'SoftwareApplication',
+      name: 'OpenCV',
+      applicationCategory: 'DeveloperApplication',
+      operatingSystem: 'Any',
+      description: DESCRIPTION,
+      url: 'https://hieudoanm.github.io/open.cv/',
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    },
+  ],
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL('https://hieudoanm.github.io/open.cv/'),
   title: {
     default: 'OpenCV — Resume toolkit',
-    template: '%s — OpenCV'
+    template: '%s — OpenCV',
   },
   description: DESCRIPTION,
   keywords: ['resume', 'CV', 'YAML', 'Rust', 'PDF', 'CLI'],
@@ -39,15 +60,15 @@ export const metadata: Metadata = {
     title: 'OpenCV — Resume toolkit',
     description: DESCRIPTION,
     url: 'https://hieudoanm.github.io/open.cv/',
-    images: ['/og.png']
+    images: ['/og.png'],
   },
   twitter: { card: 'summary_large_image', images: ['/og.png'] },
   icons: {
     icon: [
       { url: `${BASE}/favicon.ico`, sizes: 'any' },
-      { url: `${BASE}/favicon.svg`, type: 'image/svg+xml' }
-    ]
-  }
+      { url: `${BASE}/favicon.svg`, type: 'image/svg+xml' },
+    ],
+  },
 };
 
 interface RootLayoutProps {
@@ -59,8 +80,7 @@ const RootLayout: FC<RootLayoutProps> = ({ children }) => (
     lang="en"
     data-theme="open-cv-light"
     suppressHydrationWarning
-    className={`scroll-smooth antialiased motion-reduce:scroll-auto ${inter.className}`}
-  >
+    className={`scroll-smooth antialiased motion-reduce:scroll-auto ${inter.className}`}>
     <body className="bg-base-100 text-base-content m-0 leading-relaxed">
       <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       <Navbar
@@ -74,6 +94,10 @@ const RootLayout: FC<RootLayoutProps> = ({ children }) => (
         name="OpenCV"
         tagline="Resume toolkit · MIT licensed"
         githubUrl={GITHUB}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
       />
     </body>
   </html>
