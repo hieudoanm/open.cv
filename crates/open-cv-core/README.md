@@ -17,8 +17,8 @@ validation — shared by the `open-cv` CLI and the WebAssembly build consumed by
 | `src/wasm.rs`        | `#[wasm_bindgen]` exports for the landing page.                                           |
 
 `templates/` holds minijinja-syntax templates generated from the Go
-`text/template` sources by `scripts/convert_templates.py` — do not edit them
-by hand. `build.rs` embeds them into the binary at compile time.
+`text/template` sources by `scripts/convert_templates.py` — do not edit them by
+hand. `build.rs` embeds them into the binary at compile time.
 
 ## Usage
 
@@ -34,14 +34,15 @@ let html = render_html(&data, "classic/classic")?;
 ## WebAssembly
 
 ```sh
-make build-wasm    # or: pnpm --filter @open-cv/core run build:wasm
+make build-wasm    # or: pnpm --filter @open.cv/core run build:wasm
 ```
 
 Produces `pkg/` (`open_cv_core.js`, `open_cv_core_bg.wasm`, `open_cv_core.d.ts`)
-via `wasm-bindgen --target web`. `pkg/` is gitignored; `package.json` exposes
-it to pnpm as `@open-cv/core`.
+via `wasm-bindgen --target web`. `pkg/` is gitignored; `package.json` exposes it
+to pnpm as `@open.cv/core`.
 
 Exported functions (all string-in/string-out): `resume_default`, `resume_empty`,
-`resume_parse` (YAML or JSON → JSON), `resume_parse_yaml`, `resume_serialize_yaml`,
-`resume_serialize_json`, `resume_to_markdown`, `resume_render_html`, `resume_validate`,
-`resume_list_templates`, `resume_format_description`.
+`resume_parse` (YAML or JSON → JSON), `resume_parse_yaml`,
+`resume_serialize_yaml`, `resume_serialize_json`, `resume_to_markdown`,
+`resume_render_html`, `resume_validate`, `resume_list_templates`,
+`resume_format_description`.

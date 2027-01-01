@@ -1,5 +1,5 @@
 {
-  "name": "@open-cv/workspace",
+  "name": "@open.cv/workspace",
   "version": "0.0.1",
   "private": true,
   "description": "Monorepo for OpenCV",

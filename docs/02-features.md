@@ -9,6 +9,6 @@
 | serve        | CLI                | axum HTTP API + OpenAPI/Swagger         |
 | mcp          | CLI                | stdio JSON-RPC server                   |
 | templates    | core               | 64 minijinja templates (generated)      |
-| WASM         | core/@open-cv/core | Browser editor engine                   |
+| WASM         | core/@open.cv/core | Browser editor engine                   |
 | Editor       | landing/editor     | Form-based resume editor (localStorage) |
 | Landing/docs | landing            | `/`, `/downloads`, `/docs`              |

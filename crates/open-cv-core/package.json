@@ -1,5 +1,5 @@
 {
-  "name": "@open-cv/core",
+  "name": "@open.cv/core",
   "version": "0.0.1",
   "description": "OpenCV — WebAssembly bindings for open-cv-core",
   "types": "./pkg/open_cv_core.d.ts",

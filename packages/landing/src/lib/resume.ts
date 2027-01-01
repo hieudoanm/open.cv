@@ -2,18 +2,18 @@ import init, {
   resume_empty,
   resume_parse,
   resume_serialize_json,
-  resume_serialize_yaml
-} from '@open-cv/core';
+  resume_serialize_yaml,
+} from '@open.cv/core';
 import {
   RESUME_EDUCATION,
   RESUME_EXPERIENCE,
   RESUME_PROFILE,
   RESUME_PROJECTS,
-  RESUME_SKILLS
+  RESUME_SKILLS,
 } from '@/lib/resume-data';
 
 // Types mirror crates/open-cv-core/src/types.rs (serde camelCase). Serde
-// itself lives in the @open-cv/core WASM build — call ensureWasm() once
+// itself lives in the @open.cv/core WASM build — call ensureWasm() once
 // (client-side, post-mount) before using the parse/serialize helpers.
 
 export interface ResumeData {
@@ -140,17 +140,17 @@ const bullets = (summary: string, highlights: string[]): string =>
 export const defaultResume = (): ResumeData => ({
   personal: {
     fullName: RESUME_PROFILE.name,
-    jobTitle: RESUME_PROFILE.title
+    jobTitle: RESUME_PROFILE.title,
   },
   contact: {
     email: RESUME_PROFILE.email,
     phone: RESUME_PROFILE.phone,
-    address: RESUME_PROFILE.location
+    address: RESUME_PROFILE.location,
   },
   websites: {
     website: RESUME_PROFILE.website,
     linkedin: RESUME_PROFILE.linkedin,
-    github: RESUME_PROFILE.github
+    github: RESUME_PROFILE.github,
   },
   summary: RESUME_PROFILE.summary,
   experience: RESUME_EXPERIENCE.map((e) => ({
@@ -159,7 +159,7 @@ export const defaultResume = (): ResumeData => ({
     role: e.role,
     location: e.location,
     ...periodToDates(e.period),
-    description: bullets(e.summary, e.highlights)
+    description: bullets(e.summary, e.highlights),
   })),
   education: RESUME_EDUCATION.map((e) => ({
     id: uid(),
@@ -171,24 +171,24 @@ export const defaultResume = (): ResumeData => ({
     gpa: '',
     description: e.details,
     relevantSubjects: '',
-    interests: ''
+    interests: '',
   })),
   projects: RESUME_PROJECTS.map((p) => ({
     id: uid(),
     name: p.name,
     organization: '',
     description: p.description,
-    technologies: p.tech.join(', ')
+    technologies: p.tech.join(', '),
   })),
   skills: RESUME_SKILLS.map((g) => ({
     id: uid(),
     category: g.label,
-    items: g.skills.join(', ')
+    items: g.skills.join(', '),
   })),
   certifications: [],
   languages: [{ id: uid(), name: 'English', proficiency: 'Native' }],
   interests: '',
-  references: []
+  references: [],
 });
 
 const STORAGE_KEY = 'open-cv-data';

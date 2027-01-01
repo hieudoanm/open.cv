@@ -1,5 +1,5 @@
 {
-  "name": "@open-cv/landing",
+  "name": "@open.cv/landing",
   "version": "0.0.1",
   "private": true,
   "packageManager": "pnpm@12.31.0",
@@ -16,7 +16,7 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "@open-cv/core": "workspace:*",
+    "@open.cv/core": "workspace:*",
     "@tailwindcss/typography": "0.5.20",
     "marked": "18.4.5",
     "motion": "15.0.3",

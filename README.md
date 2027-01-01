@@ -33,7 +33,7 @@ and docs at `/docs`.
   OpenAPI/Swagger endpoints (axum).
 - **MCP server** — `open-cv mcp serve` speaks stdio JSON-RPC for LLM clients.
 - **WASM core** — `open-cv-core` compiles to `wasm32-unknown-unknown` and powers
-  the landing page's browser editor via the `@open-cv/core` pnpm package.
+  the landing page's browser editor via the `@open.cv/core` pnpm package.
 - **Template pipeline** — templates are generated from the Go implementation's
   sources via `scripts/convert_templates.py` and verified byte-identical.
 

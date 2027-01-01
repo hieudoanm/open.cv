@@ -5901,9 +5901,9 @@
       "language": "tsx"
     },
     {
-      "id": "external:unknown:@open-cv/core",
+      "id": "external:unknown:@open.cv/core",
       "kind": "external_symbol",
-      "name": "@open-cv/core",
+      "name": "@open.cv/core",
       "language": "typescript"
     },
     {
@@ -36905,7 +36905,7 @@
     },
     {
       "source": "file:packages/landing/src/lib/resume.ts",
-      "target": "external:unknown:@open-cv/core",
+      "target": "external:unknown:@open.cv/core",
       "kind": "imports",
       "status": "resolved_external",
       "origin": "import",
@@ -60897,7 +60897,7 @@
     },
     {
       "source": "function:packages/landing/src/lib/resume.ts::emptyResume",
-      "target": "external:unresolved:@open-cv/core.resume_empty",
+      "target": "external:unresolved:@open.cv/core.resume_empty",
       "kind": "calls",
       "status": "resolved_internal",
       "origin": "lexical",
@@ -60918,7 +60918,7 @@
     },
     {
       "source": "function:packages/landing/src/lib/resume.ts::ensureWasm",
-      "target": "external:unresolved:@open-cv/core.default",
+      "target": "external:unresolved:@open.cv/core.default",
       "kind": "calls",
       "status": "resolved_internal",
       "origin": "lexical",
@@ -61059,7 +61059,7 @@
     },
     {
       "source": "function:packages/landing/src/lib/resume.ts::parseDocument",
-      "target": "external:unresolved:@open-cv/core.resume_parse",
+      "target": "external:unresolved:@open.cv/core.resume_parse",
       "kind": "calls",
       "status": "resolved_internal",
       "origin": "lexical",
@@ -61251,7 +61251,7 @@
     },
     {
       "source": "function:packages/landing/src/lib/resume.ts::saveResume",
-      "target": "external:unresolved:@open-cv/core.resume_serialize_yaml",
+      "target": "external:unresolved:@open.cv/core.resume_serialize_yaml",
       "kind": "calls",
       "status": "resolved_internal",
       "origin": "lexical",
@@ -61314,7 +61314,7 @@
     },
     {
       "source": "function:packages/landing/src/lib/resume.ts::serializeResume",
-      "target": "external:unresolved:@open-cv/core.resume_serialize_json",
+      "target": "external:unresolved:@open.cv/core.resume_serialize_json",
       "kind": "calls",
       "status": "resolved_internal",
       "origin": "lexical",
@@ -61335,7 +61335,7 @@
     },
     {
       "source": "function:packages/landing/src/lib/resume.ts::serializeResume",
-      "target": "external:unresolved:@open-cv/core.resume_serialize_yaml",
+      "target": "external:unresolved:@open.cv/core.resume_serialize_yaml",
       "kind": "calls",
       "status": "resolved_internal",
       "origin": "lexical",

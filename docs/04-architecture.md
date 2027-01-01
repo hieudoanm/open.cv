@@ -1,17 +1,17 @@
 # 04 — Architecture
 
-- **`crates/open-cv-core`** — pure library: `types.rs` (`ResumeData` +
-  sections, serde camelCase), `load.rs` (YAML/JSON parse +
-  `DEFAULT_RESUME_YAML`), `markdown.rs`, `templates.rs` + `templates/`
-  (64 minijinja templates embedded via `build.rs`), `validate.rs`,
-  `description.rs`, `wasm.rs` (`#[wasm_bindgen]` exports).
-- **`crates/open-cv-cli`** — thin clap binary: `init`, `md`, `pdf`,
-  `validate`, `serve` (axum), `mcp` (stdio JSON-RPC). PDF renders HTML
-  in core then shells to `wkhtmltopdf` (`pdf.rs`).
-- **`packages/landing`** — Next.js static export; `/editor` uses
-  `@open-cv/core` (WASM) for live preview + YAML/JSON (de)serialisation.
-- **`scripts/convert_templates.py`** — regenerates `templates/` from the
-  Go sources.
+- **`crates/open-cv-core`** — pure library: `types.rs` (`ResumeData` + sections,
+  serde camelCase), `load.rs` (YAML/JSON parse + `DEFAULT_RESUME_YAML`),
+  `markdown.rs`, `templates.rs` + `templates/` (64 minijinja templates embedded
+  via `build.rs`), `validate.rs`, `description.rs`, `wasm.rs` (`#[wasm_bindgen]`
+  exports).
+- **`crates/open-cv-cli`** — thin clap binary: `init`, `md`, `pdf`, `validate`,
+  `serve` (axum), `mcp` (stdio JSON-RPC). PDF renders HTML in core then shells
+  to `wkhtmltopdf` (`pdf.rs`).
+- **`packages/landing`** — Next.js static export; `/editor` uses `@open.cv/core`
+  (WASM) for live preview + YAML/JSON (de)serialisation.
+- **`scripts/convert_templates.py`** — regenerates `templates/` from the Go
+  sources.
 
 ## Data flow
 
@@ -19,7 +19,7 @@
 resume.yaml ──► open-cv-core (parse/validate/render)
                     │ md / html / pdf(wkhtmltopdf)
                     ▼
-        CLI / HTTP API / MCP / WASM (@open-cv/core)
+        CLI / HTTP API / MCP / WASM (@open.cv/core)
                     │
                     ▼
         landing /editor (browser, localStorage 'open-cv-data')
@@ -39,8 +39,8 @@ resume.yaml ──► open-cv-core (parse/validate/render)
 - `types.rs` — `ResumeData` + sections (serde camelCase).
 - `load.rs` — YAML/JSON parse, `DEFAULT_RESUME_YAML`.
 - `markdown.rs` — `to_markdown`.
-- `templates.rs` + `templates/` + `build.rs` — 64 embedded minijinja
-  templates; `list_templates()`/`render_html()`.
+- `templates.rs` + `templates/` + `build.rs` — 64 embedded minijinja templates;
+  `list_templates()`/`render_html()`.
 - `validate.rs` — fail-fast schema validation.
 - `description.rs` — `{{description}}` helper (escaped, `<br>`, `•`).
 - `wasm.rs` — `#[wasm_bindgen]` string-in/string-out exports.
@@ -50,13 +50,13 @@ resume.yaml ──► open-cv-core (parse/validate/render)
 - CLI: `init`/`md`/`pdf`/`validate`/`serve`/`mcp`.
 - HTTP: axum `POST /api/v1/pdf` + OpenAPI/Swagger.
 - MCP: stdio JSON-RPC.
-- WASM: `@open-cv/core` powers `packages/landing/src/app/editor`.
+- WASM: `@open.cv/core` powers `packages/landing/src/app/editor`.
 
 ## Key decisions
 
-- **Pure core:** no I/O in `open-cv-core` → single source of truth shared
-  by CLI, HTTP, MCP and the browser editor.
-- **Generated templates:** Go sources → `convert_templates.py` →
-  byte-identical minijinja templates; never hand-edit.
-- **wkhtmltopdf at the edge:** core renders HTML; the CLI/`serve` shells
-  out for PDF — keeps core wasm-clean.
+- **Pure core:** no I/O in `open-cv-core` → single source of truth shared by
+  CLI, HTTP, MCP and the browser editor.
+- **Generated templates:** Go sources → `convert_templates.py` → byte-identical
+  minijinja templates; never hand-edit.
+- **wkhtmltopdf at the edge:** core renders HTML; the CLI/`serve` shells out for
+  PDF — keeps core wasm-clean.

@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 
-vi.mock('@open-cv/core', () => {
+vi.mock('@open.cv/core', () => {
   const empty = () => ({
     personal: {},
     contact: {},

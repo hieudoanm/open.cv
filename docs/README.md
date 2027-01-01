@@ -29,9 +29,9 @@ Delivery roadmap
 
 ## 1. Product vision
 
-OpenCV is a Rust CLI/core that renders YAML resumes to Markdown/HTML/PDF,
-plus a static Next.js site — landing page, browser resume editor (`/editor`),
-and docs (`/docs`). It is a Rust port of the Go implementation.
+OpenCV is a Rust CLI/core that renders YAML resumes to Markdown/HTML/PDF, plus a
+static Next.js site — landing page, browser resume editor (`/editor`), and docs
+(`/docs`). It is a Rust port of the Go implementation.
 
 ## 2. Target users
 
@@ -59,8 +59,8 @@ See [`01-requirements.md`](01-requirements.md).
 
 ### Journey B — Edit in the browser
 
-1. `/editor` → form-based editor → YAML/JSON matching the `ResumeData`
-   schema → download/print.
+1. `/editor` → form-based editor → YAML/JSON matching the `ResumeData` schema →
+   download/print.
 
 ## 6. Application surface
 
@@ -70,7 +70,7 @@ See [`01-requirements.md`](01-requirements.md).
 | `crates/open-cv-cli`  | `open-cv` binary (clap)                             |
 | `packages/landing`    | Next.js site: `/`, `/editor`, `/downloads`, `/docs` |
 | `scripts/`            | install.sh, install-local.sh, convert_templates.py  |
-| `@open-cv/core`       | pnpm package wrapping the WASM build                |
+| `@open.cv/core`       | pnpm package wrapping the WASM build                |
 
 ## 7. Technical architecture
 
@@ -78,9 +78,9 @@ See [`04-architecture.md`](04-architecture.md) .
 
 ## 8. Current implementation status
 
-Core + CLI + landing/editor implemented; `serve` (axum) and `mcp`
-surfaces present; 64 generated minijinja templates verified
-byte-identical to the Go originals; WASM powers the browser editor.
+Core + CLI + landing/editor implemented; `serve` (axum) and `mcp` surfaces
+present; 64 generated minijinja templates verified byte-identical to the Go
+originals; WASM powers the browser editor.
 
 ## 9. Non-functional requirements
 
@@ -96,7 +96,8 @@ See [`09-testing-strategy.md`](09-testing-strategy.md).
 
 ## 12. Deployment
 
-See [`11-deployment.md`](11-deployment.md) and [`12-operations.md`](12-operations.md).
+See [`11-deployment.md`](11-deployment.md) and
+[`12-operations.md`](12-operations.md).
 
 ## 13. Contributing
 

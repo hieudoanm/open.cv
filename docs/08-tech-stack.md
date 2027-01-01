@@ -7,7 +7,7 @@
 | CLI       | `open-cv-cli` — clap, axum (`serve`), tokio       |
 | PDF       | `wkhtmltopdf` subprocess (external dep)           |
 | MCP       | stdio JSON-RPC 2.0                                |
-| WASM      | `wasm-bindgen` → `@open-cv/core` pnpm package     |
+| WASM      | `wasm-bindgen` → `@open.cv/core` pnpm package     |
 | Landing   | Next.js 16 static export, Tailwind v4 + DaisyUI 5 |
 | Monorepo  | Cargo workspace + pnpm workspace                  |
 | CI        | GitHub Actions: Rust gate, releases, Pages        |
